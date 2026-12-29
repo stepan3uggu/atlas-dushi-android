@@ -1,4 +1,4 @@
-const prefix='atlas-dushi-android-offline-',version=prefix+'70e8793a866b31';
+const prefix='atlas-dushi-android-offline-',version=prefix+'14e1ddf6742a5c';
 const files=['./','./app.png','./apple-touch-icon.png','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version);
